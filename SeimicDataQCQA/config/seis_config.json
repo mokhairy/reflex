@@ -1,0 +1,82 @@
+{
+    "prefix": "25BB",
+    "database": {
+        "path": "data/seismic_qc.db",
+        "epsg": 3440
+    },
+    "file_paths": {
+        "PROJECT_PATH": "/Users/mkhairy/Documents/25BB_Birba",
+        "DATA_FILES_VP": "12_QC/QC_Data/Final_VP",
+        "DATA_FILES_VAPS": "12_QC/QC_Data/Complete_VAPS",
+        "DATA_FILES_QUANTUM": "12_QC/QC_Data/Receivers/",
+        "DATA_FILES_SPS": "12_QC/vib_node_data/sps_final",
+        "RESULTS_FOLDER": "25_DB/RESULTS_FOLDER"
+    },
+    "general": {
+        "FLEETS": 15,
+        "SWEEP_TIME": 9.0,
+        "PAD_DOWN_TIME": 2.5,
+        "DENSE_CRITERIUM": 15.0
+    },
+    "vp_thresholds": {
+        "avg_phase": {
+            "min": null,
+            "max": 6.0
+        },
+        "peak_phase": {
+            "min": null,
+            "max": 12.0
+        },
+        "avg_dist": {
+            "min": null,
+            "max": 30.0
+        },
+        "peak_dist": {
+            "min": null,
+            "max": 40.0
+        },
+        "avg_force": {
+            "min": 42.0,
+            "max": null
+        },
+        "peak_force": {
+            "min": 75.0,
+            "max": null
+        }
+    },
+    "node_thresholds": {
+        "frequency": {
+            "min": 9.5,
+            "max": 10.5
+        },
+        "damping": {
+            "min": 0.6,
+            "max": 0.75
+        },
+        "sensitivity": {
+            "min": 0.3,
+            "max": 0.7
+        },
+        "resistance": {
+            "min": null,
+            "max": null
+        },
+        "thd": {
+            "min": null,
+            "max": 2.0
+        },
+        "noise": {
+            "min": null,
+            "max": 5.0
+        },
+        "tilt": {
+            "min": null,
+            "max": 15.0
+        }
+    },
+    "plotting": {
+        "theme": "dark",
+        "dpi": 100,
+        "figsize": [11.6, 8.7]
+    }
+}
